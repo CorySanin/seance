@@ -7,7 +7,7 @@
     <meta name="robots" content="noindex">
 </head>
 
-<body <% if (locals.dark) { echo(`class="dark-${locals.dark}"`) }%>>
+<body <% if (locals.dark) { %>class="dark-<%= locals.dark %>"`) <% } %>>
     <div id="main">
         <div class="container panel">
             <h1><%= t('ERROR_TITLE') %></h1>
